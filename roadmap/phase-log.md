@@ -3,6 +3,35 @@ Total output lines: 901
 
 # Phase Log
 
+## 2026-12-19 — Backlog estratégico: Tenant Brand Identity y TBB Racing Delivery (#100)
+
+**Estado:** idea pendiente de diseño y priorización post-piloto; no implementar durante la marcha blanca. La estabilidad y operación de TBB mantienen la prioridad.
+
+### Objetivo y piloto
+- Explorar identidad visual propia por comercio para recursos de delivery y marketing, validando primero el concepto con TBB.
+- TBB Racing Delivery contempla un vehículo tipo monoplaza con colores e iconografía TBB, Tío Burger y HEO integrados de forma coherente, y variantes para pedidos en preparación, en camino y entregados.
+- El set piloto considera publicaciones y stories de Instagram/Facebook, stickers y piezas para WhatsApp.
+
+### Secuencia propuesta
+1. Completar y cerrar la marcha blanca de TBB sin desviar capacidad de estabilidad y operación.
+2. Diseñar y validar TBB Racing Delivery como caso real de marca.
+3. Medir su utilidad operativa y comercial y documentar la creación y actualización de las piezas.
+4. Definir un MVP multi-tenant con logotipo, paleta y elementos de marca por tienda, plantillas configurables de vehículo/mascota y exportación, sin editor gráfico complejo.
+5. Evaluar posteriormente la conexión con Meta, con permisos explícitos, revisión humana y publicación controlada; generar y exportar assets no debe requerir conectar cuentas.
+
+### Criterios de aceptación futuros
+- TBB dispone de un set coherente y reutilizable de assets de delivery y marketing.
+- Una segunda tienda configura una identidad distinta sin reutilizar ni filtrar assets de TBB; assets y configuración se separan estrictamente por tenant.
+- Los recursos se exportan en formatos definidos para feed, stories y mensajería.
+- Generación y publicación están desacopladas; toda publicación externa requiere aprobación humana explícita.
+
+### Alcance y seguimiento
+- Este registro no implementa editor avanzado, publicación automática en Meta ni branding obligatorio de TBB para otros tenants.
+- Archivo modificado: `roadmap/phase-log.md`. Contratos y estructura de Firestore afectados: ninguno en esta etapa.
+- Validación: revisión documental del alcance y `git diff --check`; no aplica ejecución de aplicación ni pruebas funcionales a este registro.
+- Riesgos pendientes: aislamiento entre tenants, formatos de exportación, derechos de uso de marca y control de publicaciones deben resolverse durante el diseño.
+- Próximo paso: cerrar la marcha blanca antes de priorizar y diseñar el piloto.
+
 ## 2026-10-29 — FIN-01: correcciones del QA humano (FIN-CLOSE-01/02, FIN-DATA-01, CASH-CLOSE-UX-01)
 
 ### Qué cambió
